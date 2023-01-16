@@ -4,7 +4,8 @@ If you have a smartmeter you should be able to create the list automatically.
 
 ![prijsplafond_meterstanden](https://user-images.githubusercontent.com/15167631/212654997-6bcacc93-7de2-4067-8431-ee433b36d808.PNG)
 
-Output of program contains all meter values and a summary for each period.
+Output of program contains results of all meter values compared to the previous meter value.
+A summary is calculated for each period.
 
 ![prijsplafond](https://user-images.githubusercontent.com/15167631/212651589-cd4d4a22-4035-4c82-8989-0a3b5c9fd468.PNG)
 
