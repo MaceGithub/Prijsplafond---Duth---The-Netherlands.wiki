@@ -14,6 +14,6 @@ For the last not completed period an estimation is calculated for the whole peri
 
 ![prijsplafond_periodes](https://user-images.githubusercontent.com/15167631/212652900-1a4487b5-82c6-4955-b5c9-934f57949743.PNG)
 
-For each period the difference between energy usage and 'prijsplafond' is calculate.
-If the energy usage is within the 'prijsplafond' then the difference is displayed in green.
-If using more energy than the 'prijsplafond' the difference is displayed in red.
+For each period the difference between energy usage and 'prijsplafond' is calculated (VERSCHIL).
+If the energy usage is within the 'prijsplafond' then the difference is displayed in **green**.
+If using more energy than the 'prijsplafond' the difference is displayed in **red**.
